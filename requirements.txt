@@ -1,0 +1,6 @@
+flask
+pillow
+google-genai
+pydantic
+python-dotenv
+cryptography==41.0.7; python_version < "3.10"
